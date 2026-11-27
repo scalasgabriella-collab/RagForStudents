@@ -1,0 +1,14 @@
+# Chiavi e credenziali
+.env
+*.key
+
+# Documenti e indici: possono contenere materiale protetto o personale
+*.pdf
+*.faiss
+*.pkl
+chroma_db/
+
+# File temporanei
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
